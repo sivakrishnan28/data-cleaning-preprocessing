@@ -1,2 +1,10 @@
 # data-cleaning-preprocessing
-Data Cleaning and Preprocessing using Python (Pandas). This project demonstrates handling missing values, removing duplicate records, standardizing text formats, converting date formats, correcting data types, and preparing a clean dataset for data analysis.
+Tools: Python, Pandas
+
+Steps:
+- Removed duplicates
+- Filled missing values
+- Standardized gender and country
+- Converted dates to DD-MM-YYYY
+- Renamed headers
+- Saved cleaned dataset
